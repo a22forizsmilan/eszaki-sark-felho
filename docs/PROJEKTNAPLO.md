@@ -1,8 +1,29 @@
 # Karácsonyi felhőlabor – projektnapló
 
+GitHub repository = távoli verziókezelt forrás;
+Actions = automatikus teszt és kiadás;
+Pages = statikus HTTPS webtárhely;
+Drive = független biztonsági másolat
+
+Tanuló / VS Code → git commit → git push
+        ↓
+GitHub repository → GitHub Actions validate
+        ↓ sikeres ellenőrzés a main ágon
+GitHub Pages → HTTPS → böngésző
+Külön mentési ág: GitHub forrás ZIP → Google Drive
+
+ez az útvonala a projekt haladásának, először localból feltöltjük githubra, az actions-sel teszteljük, pagessel hostoljuk böngészőben https-sel, és biztonság kedvéért még driveon is eltároljuk.
+
+ 1) tantermi gép letörlése → GitHub push;
+ 2) hibás JSON → Python-validálás és CI;
+ 3) illetéktelen hozzáférés → nem publikált jelszavak + Drive Restricted.
+ 4) javíthatatlan hiba → Github előző verzió letöltése
+
+A weblap tartalma kizárólag az elme kitalációja, bármilyen egybeesés a valóvilág elemeivel puszta véletlen, cégünk nem felelős semmilyen szempontból sem.
+
 ## Azonosító és linkek
-- GitHub repository URL:
-- Élő GitHub Pages oldal:
+- GitHub repository URL: https://github.com/a22forizsmilan/eszaki-sark-felho
+- Élő GitHub Pages oldal: https://a22forizsmilan.github.io/eszaki-sark-felho/
 - Mentési mappa elérhetősége (csak jogosultsággal):
 
 ## Óránkénti állapotnapló
