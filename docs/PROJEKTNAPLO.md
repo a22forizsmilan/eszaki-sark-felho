@@ -24,13 +24,15 @@ A weblap tartalma kizárólag az elme kitalációja, bármilyen egybeesés a val
 ## Azonosító és linkek
 - GitHub repository URL: https://github.com/a22forizsmilan/eszaki-sark-felho
 - Élő GitHub Pages oldal: https://a22forizsmilan.github.io/eszaki-sark-felho/
-- Mentési mappa elérhetősége (csak jogosultsággal):
+- Mentési mappa elérhetősége (csak jogosultsággal): https://drive.google.com/drive/folders/1EIz4ziojaLAVSZu8FIlhSBI_1Cw8rMf3?usp=drive_link
 
 ## Óránkénti állapotnapló
 | Óra | Elvégzett munka | Git commit azonosító | Következő lépés |
 |---|---|---|---|
-| 1. | | | |
-| 2. | | | |
+| 1. |pusholtam az állományt a git felhőbe.|
+db2ca83|folytatás az md szerkesztésével|
+| 2. |frissítettem az állományt az md szerkesztése után|
+190344a|html szerkesztése|
 | 3. | | | |
 | 4. | | | |
 | 5. | | | |
